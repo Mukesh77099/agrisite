@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriConnect - Smart Agriculture</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f9f1;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #14532d;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #86efac;
+}
+
+.hero {
+    min-height: 550px;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600")
+    center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 25px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #22c55e;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #15803d;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #166534;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    padding-bottom: 20px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #15803d;
+    margin: 15px;
+}
+
+.card p {
+    padding: 0 15px;
+}
+
+.technology {
+    background: #e8f5e9;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tech-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.tech-box h3 {
+    color: #15803d;
+    margin-bottom: 10px;
+}
+
+.benefits ul {
+    display: inline-block;
+    text-align: left;
+    font-size: 18px;
+}
+
+.benefits li {
+    margin: 12px 0;
+}
+
+.contact {
+    background: #e8f5e9;
+}
+
+form {
+    max-width: 550px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    padding: 14px;
+    background: #15803d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #14532d;
+}
+
+footer {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cards, .tech-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <h2>🌱 AgriConnect</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#crops">Crops</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Welcome to Smart Agriculture</h1>
+        <p>Growing a Better Future Through Modern Farming</p>
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Agriculture</h2>
+    <p>
+        Agriculture is the backbone of our country. It plays an
+        important role in the economy and provides food,
+        employment and raw materials. AgriConnect provides
+        knowledge about modern farming, organic agriculture
+        and sustainable crop production.
+    </p>
+</section>
+
+<section id="crops">
+    <h2>Popular Crops</h2>
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600" alt="Wheat">
+            <h3>Wheat</h3>
+            <p>Wheat is an important cereal crop used to make flour and bread.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1536631008754-1d3e9e7c2b7a?w=600" alt="Rice">
+            <h3>Rice</h3>
+            <p>Rice is one of the most widely consumed staple foods worldwide.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?w=600" alt="Sugarcane">
+            <h3>Sugarcane</h3>
+            <p>Sugarcane is a major commercial crop used for sugar production.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="technology" id="technology">
+    <h2>Modern Farming Techniques</h2>
+    <div class="tech-grid">
+
+        <div class="tech-box">
+            <h3>💧 Drip Irrigation</h3>
+            <p>Provides water directly to plant roots and reduces water wastage.</p>
+        </div>
+
+        <div class="tech-box">
+            <h3>🌿 Organic Farming</h3>
+            <p>Uses natural fertilizers and eco-friendly farming methods.</p>
+        </div>
+
+        <div class="tech-box">
+            <h3>🚜 Smart Machinery</h3>
+            <p>Modern machines help farmers improve productivity.</p>
+        </div>
+
+        <div class="tech-box">
+            <h3>🌦️ Weather Awareness</h3>
+            <p>Weather information helps farmers plan agricultural activities.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="benefits">
+    <h2>Benefits of Agriculture</h2>
+    <ul>
+        <li>Provides food for the population.</li>
+        <li>Creates employment opportunities.</li>
+        <li>Supports the national economy.</li>
+        <li>Provides raw materials for industries.</li>
+        <li>Supports rural development.</li>
+    </ul>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions about our agriculture project?</p>
+
+    <form action="mailto:your-email@example.com"
+          method="post" enctype="text/plain">
+
+        <input type="text" name="Name"
+               placeholder="Enter your name" required>
+
+        <input type="email" name="Email"
+               placeholder="Enter your email" required>
+
+        <textarea name="Message"
+                  placeholder="Enter your message"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 AgriConnect | College Project</p>
+    <p>Designed using HTML and CSS</p>
+</footer>
+
+</body>
+</html>
